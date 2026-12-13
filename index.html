@@ -189,6 +189,12 @@ h3.script{font-size:clamp(1.9rem,5.6vw,2.5rem);font-weight:400;line-height:1}
 .rules li{counter-increment:r;display:grid;grid-template-columns:2.4rem minmax(0,1fr);align-items:baseline;font-size:1.08rem;line-height:1.6}
 .rules li::before{content:counter(r);font-family:var(--script);font-style:italic;font-weight:400;font-size:2.3rem;line-height:1;color:var(--accent)}
 .closing{font-family:var(--script);font-style:italic;font-weight:400;font-size:clamp(2rem,6.4vw,3rem);line-height:1.08;margin:34px 0 0;color:var(--fg)}
+.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"board door man" "board door y27" "gifts lucky lucky";gap:6px;margin-top:44px}
+.collage figure{position:relative;margin:0;overflow:hidden;min-height:0}
+.collage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.c-board{grid-area:board}.c-door{grid-area:door}.c-lucky{grid-area:lucky}
+.c-man{grid-area:man;aspect-ratio:610/493}.c-27{grid-area:y27;aspect-ratio:1199/868}.c-gifts{grid-area:gifts;aspect-ratio:4/5}
+.c-man img,.c-27 img{object-fit:contain;background:#f5ece6}
 .big-accent{display:block;margin-top:10px;font-family:var(--script);font-style:italic;font-weight:400;font-size:clamp(2.3rem,7.4vw,3.5rem);line-height:1.02;color:var(--fg)}
 .need{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
 .need li{font-size:1.02rem;max-width:40em}
@@ -428,7 +434,14 @@ a:focus-visible{outline:1px solid var(--taupe);outline-offset:2px}
 
 
 
-  <figure class="solo"><img src="img/card_2027.jpg" alt=""></figure>
+  <div class="collage" aria-hidden="true">
+    <figure class="c-board"><img src="img/col_board.jpg" alt=""></figure>
+    <figure class="c-door"><img src="img/col_door.jpg" alt=""></figure>
+    <figure class="c-man"><img src="img/col_manifest.jpg" alt=""></figure>
+    <figure class="c-27"><img src="img/col_2027.jpg" alt=""></figure>
+    <figure class="c-gifts"><img src="img/col_gifts.jpg" alt=""></figure>
+    <figure class="c-lucky"><img src="img/col_lucky.jpg" alt=""></figure>
+  </div>
   <p class="closing">Пусть все ваши желания исполнятся. С наступающим!</p>
 
   <footer>Елизавета Савкова</footer>
