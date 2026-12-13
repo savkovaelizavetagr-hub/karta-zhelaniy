@@ -201,7 +201,9 @@ h3.script{font-size:clamp(1.9rem,5.6vw,2.5rem);font-weight:400;line-height:1}
 .need em{font-family:var(--script);font-style:italic;font-weight:400;font-size:1.55em;line-height:1}
 .head h2.h2-long{font-size:clamp(2.1rem,6.6vw,3.3rem);line-height:1}
 .video{display:flex;flex-direction:column;gap:12px;margin-top:34px;text-decoration:none;color:var(--fg)}
-.wrap > .video:first-child{margin-top:8px}
+.intro-line{font-size:clamp(1.15rem,3.4vw,1.4rem);font-weight:300;line-height:1.45;color:var(--fg);margin:0;max-width:36em}
+.draft-bar + .intro-line{margin-top:28px}
+.intro-line + .video{margin-top:28px}
 .video img{display:block;width:100%;height:auto;transition:opacity .15s}
 .video:hover img{opacity:.92}
 .v-cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
@@ -225,15 +227,17 @@ a:focus-visible{outline:1px solid var(--taupe);outline-offset:2px}
       <h1 class="script">Future Self Board</h1>
       <p class="sub script">карта желаний</p>
     </div>
-    <p class="cover-bottom">как сделать карту желаний на 2027 год, чтобы все мечты сбылись</p>
+    <div class="cover-corners" aria-hidden="true" style="visibility:hidden"><span>@elizavetasavkova</span></div>
   </div>
 </div>
 
 <main class="wrap">
 
+  <p class="intro-line">Как сделать карту желаний на 2027 год, чтобы все мечты сбылись</p>
+
   <a class="video" href="https://www.youtube.com/watch?v=coae2Esj-hY" target="_blank" rel="noopener">
-    <img src="img/video_cover.jpg" alt="Видео на YouTube: как сделать карту желаний 2027, чтобы все мечты сбылись">
     <span class="v-cap"><span class="v-t">подробное видео как дополнение к статье</span><span class="v-go">смотреть на YouTube →</span></span>
+    <img src="img/video_cover.jpg" alt="Видео на YouTube: как сделать карту желаний 2027, чтобы все мечты сбылись">
   </a>
 
   <section id="intro">
