@@ -58,9 +58,6 @@ b{font-weight:500}
 /* оглавление */
 .draft-bar{background:var(--soft);padding:14px 18px;font-size:.88rem;color:var(--muted);line-height:1.5}
 .draft-bar b{color:var(--fg)}
-.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
-.toc a{border:1px solid var(--line);padding:6px 12px;font-size:.86rem;text-decoration:none;color:var(--muted);transition:border-color .15s,color .15s}
-.toc a:hover{border-color:var(--taupe);color:var(--fg)}
 
 /* разделы */
 section{padding-block:76px 8px;position:relative;scroll-margin-top:16px}
@@ -193,6 +190,7 @@ h3.script{font-size:clamp(1.9rem,5.6vw,2.5rem);font-weight:400;line-height:1}
 .need em{font-family:var(--script);font-style:italic;font-weight:400;font-size:1.55em;line-height:1}
 .head h2.h2-long{font-size:clamp(2.1rem,6.6vw,3.3rem);line-height:1}
 .video{display:flex;flex-direction:column;gap:12px;margin-top:34px;text-decoration:none;color:var(--fg)}
+.wrap > .video:first-child{margin-top:8px}
 .video img{display:block;width:100%;height:auto;transition:opacity .15s}
 .video:hover img{opacity:.92}
 .v-cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
@@ -221,17 +219,6 @@ a:focus-visible{outline:1px solid var(--taupe);outline-offset:2px}
 </div>
 
 <main class="wrap">
-
-  <nav class="toc" aria-label="Содержание">
-    <a href="#intro">что такое Future Self Board</a>
-    <a href="#came-true">что сбылось</a>
-    <a href="#step-1">шаг 1</a>
-    <a href="#step-2">шаг 2</a>
-    <a href="#need">что понадобится</a>
-    <a href="#step-3">шаг 3</a>
-    <a href="#launch">как запустить карту</a>
-    <a href="#priority">чтобы мечты исполнились</a>
-  </nav>
 
   <a class="video" href="https://www.youtube.com/watch?v=coae2Esj-hY" target="_blank" rel="noopener">
     <img src="img/video_cover.jpg" alt="Видео на YouTube: как сделать карту желаний 2027, чтобы все мечты сбылись">
