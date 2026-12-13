@@ -195,6 +195,9 @@ h3.script{font-size:clamp(1.9rem,5.6vw,2.5rem);font-weight:400;line-height:1}
 .c-board{grid-area:board}.c-door{grid-area:door}.c-lucky{grid-area:lucky}
 .c-man{grid-area:man;aspect-ratio:610/493}.c-27{grid-area:y27;aspect-ratio:1199/868}.c-gifts{grid-area:gifts}.c-lucky{aspect-ratio:2.2}
 .c-man img,.c-27 img{object-fit:contain;background:#f5ece6}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.socials a{flex:1 1 140px;background:var(--accent);color:#fff;text-decoration:none;font-family:var(--script);font-style:italic;font-weight:400;font-size:1.4rem;line-height:1.2;padding:12px 20px;text-align:center;transition:opacity .15s}
+.socials a:hover{opacity:.88}
 .big-accent{display:block;margin-top:10px;font-family:var(--script);font-style:italic;font-weight:400;font-size:clamp(2.3rem,7.4vw,3.5rem);line-height:1.02;color:var(--fg)}
 .need{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
 .need li{font-size:1.02rem;max-width:40em}
@@ -445,6 +448,11 @@ a:focus-visible{outline:1px solid var(--taupe);outline-offset:2px}
     <figure class="c-lucky"><img src="img/col_lucky.jpg" alt=""></figure>
   </div>
   <p class="closing">Пусть все ваши желания исполнятся. С наступающим!</p>
+  <nav class="socials" aria-label="Мои соцсети">
+    <a href="https://instagram.com/elizavetasavkova" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://t.me/elizavetasavkova" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://www.youtube.com/@elizavetasavkova" target="_blank" rel="noopener">YouTube</a>
+  </nav>
 
   <footer>Елизавета Савкова</footer>
 </main>
