@@ -192,6 +192,12 @@ h3.script{font-size:clamp(1.9rem,5.6vw,2.5rem);font-weight:400;line-height:1}
 .need li{font-size:1.02rem;max-width:40em}
 .need em{font-family:var(--script);font-style:italic;font-weight:400;font-size:1.55em;line-height:1}
 .head h2.h2-long{font-size:clamp(2.1rem,6.6vw,3.3rem);line-height:1}
+.video{display:flex;flex-direction:column;gap:12px;margin-top:34px;text-decoration:none;color:var(--fg)}
+.video img{display:block;width:100%;height:auto;transition:opacity .15s}
+.video:hover img{opacity:.92}
+.v-cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
+.v-t{font-family:var(--script);font-style:italic;font-weight:400;font-size:clamp(1.4rem,4.2vw,1.9rem);line-height:1.1}
+.v-go{font-size:.9rem;color:var(--accent)}
 .dl{display:inline-block;width:fit-content;background:var(--accent);color:#fff;text-decoration:none;font-family:var(--script);font-style:italic;font-size:1.3rem;padding:12px 24px;transition:opacity .15s}
 .dl:hover{opacity:.88}
 .solo{margin:40px auto 0;max-width:340px}
@@ -226,6 +232,11 @@ a:focus-visible{outline:1px solid var(--taupe);outline-offset:2px}
     <a href="#launch">как запустить карту</a>
     <a href="#priority">чтобы мечты исполнились</a>
   </nav>
+
+  <a class="video" href="https://www.youtube.com/watch?v=coae2Esj-hY" target="_blank" rel="noopener">
+    <img src="img/video_cover.jpg" alt="Видео на YouTube: как сделать карту желаний 2027, чтобы все мечты сбылись">
+    <span class="v-cap"><span class="v-t">подробное видео как дополнение к статье</span><span class="v-go">смотреть на YouTube →</span></span>
+  </a>
 
   <section id="intro">
     <div class="head"><h2 class="script">что такое Future Self Board</h2></div>
